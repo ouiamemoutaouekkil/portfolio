@@ -1,4 +1,36 @@
 // ===========================
+// PROJECT FILTERING
+// ===========================
+
+const filterButtons = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+
+filterButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    // Remove active class from all buttons
+    filterButtons.forEach(btn => btn.classList.remove('active'));
+    
+    // Add active class to clicked button
+    button.classList.add('active');
+    
+    const filterValue = button.getAttribute('data-filter');
+    
+    // Filter projects with animation
+    projectCards.forEach((card, index) => {
+      const cardCategory = card.getAttribute('data-category');
+      
+      if (filterValue === 'all' || cardCategory === filterValue) {
+        card.classList.remove('hidden');
+        // Reapply animation with staggered delay
+        card.style.animation = `fadeIn 0.6s ease ${index * 0.1}s forwards`;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+  });
+});
+
+// ===========================
 // MOBILE NAVIGATION TOGGLE
 // ===========================
 
