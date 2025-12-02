@@ -3,50 +3,253 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Portfolio | Developer & Designer</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <!-- HEADER & NAVIGATION -->
     <header>
-        <nav>
-            <h1>Your Name</h1>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="container flex-between">
+            <div class="logo animate-fade">
+                <h1 style="font-size: 1.5rem; margin: 0;">Portfolio</h1>
+            </div>
+            <nav class="flex flex-gap-4">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
     </header>
+
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Brief introduction about yourself.</p>
-        </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="project-list">
-                <!-- Add your projects here -->
-                <div class="project">
-                    <h3>Project Title</h3>
-                    <p>Short description of the project.</p>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="container text-center">
+                <h1 class="animate-fade">Welcome to My Portfolio</h1>
+                <p class="text-large text-muted" style="margin-bottom: 2rem; animation: fadeIn 0.8s ease 0.2s both;">
+                    Full-Stack Developer | UI/UX Enthusiast | Creative Problem Solver
+                </p>
+                <div class="flex-center flex-gap-2" style="animation: fadeIn 0.8s ease 0.4s both;">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
                 </div>
             </div>
         </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <form>
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" required></textarea>
-                <button type="submit">Send</button>
-            </form>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="grid-2 flex-gap-4" style="margin-top: 3rem;">
+                    <div class="animate-slide-left">
+                        <img src="https://via.placeholder.com/400x400" alt="Profile" style="border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.15);">
+                    </div>
+                    <div class="animate-slide-right flex-column flex-gap-3 p-4">
+                        <div>
+                            <h3>Hi, I'm [Your Name]</h3>
+                            <p class="text-muted" style="margin-top: 1rem;">
+                                I'm a passionate full-stack developer with 5+ years of experience building beautiful and functional web applications. I specialize in modern web technologies and love turning ideas into reality.
+                            </p>
+                        </div>
+                        <div>
+                            <h4>My Skills</h4>
+                            <div class="flex flex-wrap flex-gap-2" style="margin-top: 1rem;">
+                                <span class="badge">HTML5</span>
+                                <span class="badge">CSS3</span>
+                                <span class="badge">JavaScript</span>
+                                <span class="badge">React</span>
+                                <span class="badge">Node.js</span>
+                                <span class="badge">MongoDB</span>
+                                <span class="badge">UI/UX Design</span>
+                                <span class="badge">Responsive Design</span>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn btn-primary" style="width: fit-content;">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+            <div class="container">
+                <h2>Featured Projects</h2>
+                <div class="grid-3 flex-gap-4" style="margin-top: 3rem;">
+                    
+                    <!-- Project 1 -->
+                    <div class="card animate-fade">
+                        <div class="card-image">
+                            <img src="https://via.placeholder.com/400x300" alt="E-Commerce Platform">
+                            <div class="portfolio-overlay flex-center">
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                        <h3>E-Commerce Platform</h3>
+                        <p class="text-muted">A full-stack e-commerce solution with payment integration, user authentication, and inventory management.</p>
+                        <div class="flex flex-wrap flex-gap-2" style="margin-top: 1rem;">
+                            <span class="badge-sm">React</span>
+                            <span class="badge-sm">Node.js</span>
+                            <span class="badge-sm">MongoDB</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="card animate-fade" style="animation-delay: 0.1s;">
+                        <div class="card-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Task Management App">
+                            <div class="portfolio-overlay flex-center">
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                        <h3>Task Management App</h3>
+                        <p class="text-muted">Collaborative task management tool with real-time updates, team collaboration, and progress tracking features.</p>
+                        <div class="flex flex-wrap flex-gap-2" style="margin-top: 1rem;">
+                            <span class="badge-sm">Vue.js</span>
+                            <span class="badge-sm">Firebase</span>
+                            <span class="badge-sm">Tailwind</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="card animate-fade" style="animation-delay: 0.2s;">
+                        <div class="card-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Weather Dashboard">
+                            <div class="portfolio-overlay flex-center">
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                        <h3>Weather Dashboard</h3>
+                        <p class="text-muted">Real-time weather application with location-based forecasts, interactive maps, and weather alerts.</p>
+                        <div class="flex flex-wrap flex-gap-2" style="margin-top: 1rem;">
+                            <span class="badge-sm">React</span>
+                            <span class="badge-sm">API</span>
+                            <span class="badge-sm">Chart.js</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="card animate-fade" style="animation-delay: 0.3s;">
+                        <div class="card-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Social Media App">
+                            <div class="portfolio-overlay flex-center">
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                        <h3>Social Media App</h3>
+                        <p class="text-muted">Social networking platform with user profiles, posts, comments, likes, and real-time messaging.</p>
+                        <div class="flex flex-wrap flex-gap-2" style="margin-top: 1rem;">
+                            <span class="badge-sm">MERN Stack</span>
+                            <span class="badge-sm">Socket.io</span>
+                            <span class="badge-sm">JWT</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="card animate-fade" style="animation-delay: 0.4s;">
+                        <div class="card-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Portfolio Generator">
+                            <div class="portfolio-overlay flex-center">
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                        <h3>Portfolio Generator</h3>
+                        <p class="text-muted">Automated portfolio builder that generates beautiful portfolios from user data with customizable templates.</p>
+                        <div class="flex flex-wrap flex-gap-2" style="margin-top: 1rem;">
+                            <span class="badge-sm">Next.js</span>
+                            <span class="badge-sm">PostgreSQL</span>
+                            <span class="badge-sm">Stripe</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="card animate-fade" style="animation-delay: 0.5s;">
+                        <div class="card-image">
+                            <img src="https://via.placeholder.com/400x300" alt="Fitness Tracker">
+                            <div class="portfolio-overlay flex-center">
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                        <h3>Fitness Tracker</h3>
+                        <p class="text-muted">Comprehensive fitness tracking app with workout logs, nutrition tracking, and personalized fitness goals.</p>
+                        <div class="flex flex-wrap flex-gap-2" style="margin-top: 1rem;">
+                            <span class="badge-sm">React Native</span>
+                            <span class="badge-sm">Redux</span>
+                            <span class="badge-sm">Health APIs</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="bg-light">
+            <div class="container-sm">
+                <h2>Get In Touch</h2>
+                <p class="text-center text-muted" style="margin-bottom: 2rem;">
+                    Have a project in mind? Let's collaborate and create something amazing together!
+                </p>
+                <form class="contact-form" style="max-width: 500px; margin: 0 auto;">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+            </div>
         </section>
     </main>
+
+    <!-- FOOTER -->
     <footer>
-        <p>&copy; 2024 Your Name. All rights reserved.</p>
+        <div class="container">
+            <div class="grid-3 flex-gap-4 py-4">
+                <div>
+                    <h4>Portfolio</h4>
+                    <p class="text-muted">Building beautiful digital experiences</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="flex-column flex-gap-1">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Follow Me</h4>
+                    <div class="flex flex-gap-2">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top py-3 text-center text-muted">
+                <p>&copy; 2025 Your Name. All rights reserved.</p>
+            </div>
+        </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
